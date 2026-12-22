@@ -3,7 +3,7 @@
 `wp_theme-demo_site_design_restaurant` は、レストラン向けデモサイトを想定した **WordPress テーマ** です。
 トップページ、アーカイブ、個別ページなどのテンプレートを含み、フロントエンド資産のビルドには Node.js ベースのツールを利用します。
 
-<img alt="image" src="https://github.com/canvas-sapporo/wp_theme-demo_site_design_restaurant/blob/main/README.gif" />
+<img width="1366" height="2279" alt="image" src="https://github.com/user-attachments/assets/86bc70ff-6c97-42b1-ba86-d25e14b2b0b6" />
 
 ## 前提環境
 
